@@ -14,7 +14,7 @@ console.log(obj.r); // 调用getter r(), 输出x.
 
 ***
 
-> Serialization.
+* Serialization.
 序列化指将对象的状态转换为字符串，也可以将字符串还原为对象。
 JSON.stringify(), JSON.parse()可用来序列化和还原JavaScript对象.
 JSON全称是"JavaScriptObjectNotation"---JavaScript对象表示法.
@@ -27,6 +27,6 @@ p = JSON.parse(s);
 ***
 
 7.Array
-array.splice(index,**howmany**,item1,.....,itemX)
+`array.splice(index,**howmany**,item1,.....,itemX)`
 
 
