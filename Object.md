@@ -29,4 +29,11 @@ p = JSON.parse(s);
 7.Array
 `array.splice(index,**howmany**,item1,.....,itemX)`
 
+javaScript, arguments可以灵活获取形参个数：
+`	function arg() {`
+		`var str =arguments.length;`
+		`for(i = 0; i<str; i++)`
+			`console.log(arguments[i]);`
+	`};`
+	`arg(1,2,3,4,'a,b,c');`
 
