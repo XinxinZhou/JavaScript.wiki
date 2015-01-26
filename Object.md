@@ -24,3 +24,9 @@ p = JSON.parse(s);
 但有些对象无法用JSON.stringify和JSON.parse序列化和还原.
 
 
+***
+
+7.Array
+array.splice(index,**howmany**,item1,.....,itemX)
+
+
