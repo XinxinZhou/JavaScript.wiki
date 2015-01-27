@@ -37,3 +37,7 @@ javaScript, arguments可以灵活获取形参个数：
 	`};`
 	`arg(1,2,3,4,'a,b,c');`
 
+
+
+forEach.break
+http://cwestblog.com/2011/06/30/javascript-foreach-with-breaking/
